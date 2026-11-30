@@ -1,0 +1,15 @@
+{
+  "name": "stegbolaget-pricing-case-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Case study: exact-öre pricing and Swedish VAT in a production rental and sales system",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "lint": "node scripts/check-money-rounding.mjs"
+  },
+  "license": "MIT"
+}
